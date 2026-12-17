@@ -4,6 +4,10 @@ This file lists the changes in each release of I See Logic Pro. The newest relea
 
 ## Unreleased
 
+### Changed
+
+- The theme is tested with Logic Pro 13.0.1 (build 7801.111.1). The app no longer shows a warning for this build. With Logic Pro 13.0 (build 7801), the app now shows the warning, but the theme works the same.
+
 ### Added
 
 - A German translation of the app. macOS now shows the window, the buttons, the help text and the status line in German when German is the system language. The other languages stay English.
