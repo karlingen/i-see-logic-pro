@@ -12,7 +12,7 @@ The theme is a small library that Logic Pro loads at launch. It changes nothing 
 
 ![Logic Pro with the Light preset of I See Logic Pro](docs/light-theme.png)
 
-This project is a prototype. It is not from Apple, and Apple does not support it.
+This is an independent project. It is not from Apple, and Apple does not support it.
 
 ## Requirements
 
